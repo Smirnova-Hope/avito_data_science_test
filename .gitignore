@@ -1,0 +1,6 @@
+data/
+*.csv
+dataset_*.txt
+.venv/
+.idea/
+__pycache__/
